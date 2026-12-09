@@ -66,7 +66,7 @@
 
 CoreLogic — rebranded as Cotality in 2025 — is a property data and analytics company providing real estate, mortgage, tax, hazard, and climate-risk information across approximately 99% of U.S. residential properties plus operations in Australia, New Zealand, the United Kingdom, Canada, Germany, and India. The company was taken private by Stone Point Capital and Insight Partners in June 2021 in a $6B transaction. The primary public developer surface is Trestle (trestle-documentation.corelogic.com / api.cotality.com), which delivers MLS listing, member, office, media, and team data via a RESO Web API 2.0 / OData 4.0 endpoint, a RETS 1.8 endpoint, and a Direct Web API for Matrix CRM and MLO (member loan officer) integrations. Most other Cotality data products — 360 Property Data, Climate Risk Analytics, Discovery Platform — are delivered through cloud data shares (AWS, Databricks, Google Cloud, Azure, Snowflake) and SFTP rather than self-service REST APIs and are gated behind enterprise sales.
 
-**Areas:** Climate Risk · CoreLogic · Cotality · Direct Web API · Hazard Data · Insurance Data · Listings · Matrix MLS · Mortgage Data · MLS · OData · OneHome
+**Areas:** Climate Risk · CoreLogic · Cotality · Direct Web API · Hazard Data · Insurance Data · Listings · Matrix MLS · Mortgage Data · MLS · OData · One Home
 
 ## CoreLogic (Cotality) on APIs.io
 
@@ -110,24 +110,32 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Corelogic Agentic Access](https://apis.io/agentic-access/corelogic/corelogic-agentic-access/)
+- [CoreLogic (Cotality) Agentic Access](https://apis.io/agentic-access/corelogic/corelogic-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (14)
 
 The data models the API reads and writes.
 
 - [CoreLogic Climate Risk Score](https://apis.io/schemas/corelogic/corelogic-climate-risk/)
 - [Direct Web API CRM Contact](https://apis.io/schemas/corelogic/corelogic-contact/)
+- [EmailHistory](https://apis.io/schemas/corelogic/corelogic-email-history/)
+- [List](https://apis.io/schemas/corelogic/corelogic-list/)
 - [RESO Media](https://apis.io/schemas/corelogic/corelogic-media/)
+- [MediaCollection](https://apis.io/schemas/corelogic/corelogic-media-collection/)
 - [RESO Member](https://apis.io/schemas/corelogic/corelogic-member/)
+- [MemberCollection](https://apis.io/schemas/corelogic/corelogic-member-collection/)
 - [RESO Office](https://apis.io/schemas/corelogic/corelogic-office/)
+- [OfficeCollection](https://apis.io/schemas/corelogic/corelogic-office-collection/)
+- [PortalContent](https://apis.io/schemas/corelogic/corelogic-portal-content/)
 - [RESO Property](https://apis.io/schemas/corelogic/corelogic-property/)
+- [PropertyCollection](https://apis.io/schemas/corelogic/corelogic-property-collection/)
+- [SavedSearch](https://apis.io/schemas/corelogic/corelogic-saved-search/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Corelogic Property Structure](https://apis.io/json-structure/corelogic/corelogic-property-structure/)
+- [CoreLogic (Cotality) Property Structure](https://apis.io/json-structure/corelogic/corelogic-property-structure/)
 
 #### JSON-LD (1)
 
@@ -145,11 +153,11 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Corelogic Climate Risk Score Example](https://apis.io/examples/corelogic/corelogic-climate-risk-score-example/)
-- [Corelogic Direct Webapi Create Contact Example](https://apis.io/examples/corelogic/corelogic-direct-webapi-create-contact-example/)
-- [Corelogic Trestle Oauth Token Example](https://apis.io/examples/corelogic/corelogic-trestle-oauth-token-example/)
-- [Corelogic Trestle Query Media Example](https://apis.io/examples/corelogic/corelogic-trestle-query-media-example/)
-- [Corelogic Trestle Query Property Example](https://apis.io/examples/corelogic/corelogic-trestle-query-property-example/)
+- [CoreLogic (Cotality) Climate Risk Score Example](https://apis.io/examples/corelogic/corelogic-climate-risk-score-example/)
+- [CoreLogic (Cotality) Direct Webapi Create Contact Example](https://apis.io/examples/corelogic/corelogic-direct-webapi-create-contact-example/)
+- [CoreLogic (Cotality) Trestle Oauth Token Example](https://apis.io/examples/corelogic/corelogic-trestle-oauth-token-example/)
+- [CoreLogic (Cotality) Trestle Query Media Example](https://apis.io/examples/corelogic/corelogic-trestle-query-media-example/)
+- [CoreLogic (Cotality) Trestle Query Property Example](https://apis.io/examples/corelogic/corelogic-trestle-query-property-example/)
 
 #### Collections (24)
 
@@ -180,44 +188,45 @@ Postman and Open Collection request collections.
 - [CoreLogic Trestle RESO Web API](https://apis.io/collections/corelogic/open-corelogic-trestle-reso-web-api/)
 - [CoreLogic Trestle Direct Web API — CRM Contacts UserRegistry API](https://apis.io/collections/corelogic/open-corelogic-userregistry-api/)
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [CoreLogic (Cotality) — direct webapi crm rules](https://apis.io/rules/corelogic/corelogic-direct-webapi-crm-rules/)
 - [CoreLogic (Cotality) — jsonschema rules](https://apis.io/rules/corelogic/corelogic-jsonschema-spectral-rules/)
+- [CoreLogic (Cotality) API Rules](https://apis.io/rules/corelogic/corelogic-rules/)
 - [CoreLogic (Cotality) — trestle reso web api rules](https://apis.io/rules/corelogic/corelogic-trestle-reso-web-api-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Corelogic Authentication](https://apis.io/security/corelogic/corelogic-authentication/)
-- [Corelogic Domain Security](https://apis.io/security/corelogic/corelogic-domain-security/)
+- [CoreLogic (Cotality) Authentication](https://apis.io/security/corelogic/corelogic-authentication/)
+- [CoreLogic (Cotality) Domain Security](https://apis.io/security/corelogic/corelogic-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Corelogic Scopes](https://apis.io/scopes/corelogic/corelogic-scopes/)
+- [CoreLogic (Cotality) Scopes](https://apis.io/scopes/corelogic/corelogic-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Corelogic Plans Pricing](https://apis.io/plans/corelogic/corelogic-plans-pricing/)
+- [CoreLogic (Cotality) Plans Pricing](https://apis.io/plans/corelogic/corelogic-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Corelogic Rate Limits](https://apis.io/rate-limits/corelogic/corelogic-rate-limits/)
+- [CoreLogic (Cotality) Rate Limits](https://apis.io/rate-limits/corelogic/corelogic-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Corelogic Finops](https://apis.io/finops/corelogic/corelogic-finops/)
+- [CoreLogic (Cotality) Finops](https://apis.io/finops/corelogic/corelogic-finops/)
 
 ## Where to find this API
 
@@ -226,26 +235,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.cotality.com)
 - [Documentation](https://trestle-documentation.corelogic.com/)
 - [Getting started](https://trestle-documentation.corelogic.com/webapi.html)
-- [API reference](https://trestle-documentation.corelogic.com/webapi-reference.html)
 - [Blog](https://www.cotality.com/insights)
-- [Terms of service](https://www.cotality.com/terms-of-use)
+- [Terms of service](https://www.cotality.com/legal/terms-of-use)
 - [Privacy policy](https://www.cotality.com/privacy-policy)
 - [GitHub](https://github.com/corelogic)
 
 ## API Evangelist rating
 
-**Kin Score 42.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.2 |
-| Contract quality | 56.1 |
+| Discoverability | 66.1 |
+| Contract quality | 61.1 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 25.0 |
+| Access clarity | 29.8 |
 
-**Agent readiness 23.7** — agent-aware
+**Agent readiness 28.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -255,7 +263,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -270,8 +278,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 33.3** — Insurance
+**Regulatory alignment 28.1** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/corelogic/](https://apis.io/providers/corelogic/).
 
